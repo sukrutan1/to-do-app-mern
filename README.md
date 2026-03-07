@@ -17,6 +17,14 @@ This application provides a seamless user experience by combining a modern front
 
 ---
 
+## 📱 App Preview
+
+<div align="center">
+  <img src="./frontend/public/image.png" alt="ThinkBoard Interface" width="800">
+</div>
+
+---
+
 ## 🛠️ Tech Stack
 
 The project is built using the following technologies:
